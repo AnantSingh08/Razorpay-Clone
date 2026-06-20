@@ -3,7 +3,6 @@ package com.asinghcoding.razorpay.merchant.entity;
 import com.asinghcoding.razorpay.common.enums.BusinessType;
 import com.asinghcoding.razorpay.common.enums.MerchantStatus;
 import jakarta.persistence.*;
-import lombok.*;
 
 import java.util.UUID;
 
